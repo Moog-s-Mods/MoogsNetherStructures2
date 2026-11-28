@@ -5,6 +5,7 @@
   "biomes": "#mns:has_structure/nether_biomes",
   "land_search_direction": "LOWEST_LAND",
   "cannot_spawn_in_liquid": false,
+  "min_footprint_in_liquid": 0.75,
   "min_y_allowed": 30,
   "max_y_allowed": 32,
   "step": "surface_structures",
