@@ -14,17 +14,41 @@
         "projection": "rigid",
         "enhanced_terrain_adaptation": {
           "kernel_size": 20,
-          "kernel_distance": 36,
+          "kernel_distance": 16,
           "top": "carve",
           "bottom": "none",
           "padding": {
-            "x": 2,
-            "z": 2,
+            "x": 0,
+            "z": 0,
             "top": 4,
             "bottom": 0
           }
         },
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "adaptation_area": {
+          "columns": [
+            { "x": [12, 13], "z": [0, 0] },
+            { "x": [19, 20], "z": [0, 0] },
+            { "x": [9, 21], "z": [1, 2] },
+            { "x": [29, 29], "z": [1, 1] },
+            { "x": [27, 32], "z": [2, 2] },
+            { "x": [9, 33], "z": [3, 3] },
+            { "x": [6, 34], "z": [4, 4] },
+            { "x": [5, 34], "z": [5, 5] },
+            { "x": [1, 36], "z": [6, 6] },
+            { "x": [0, 36], "z": [7, 7] },
+            { "x": [2, 36], "z": [8, 10] },
+            { "x": [3, 36], "z": [11, 11] },
+            { "x": [6, 35], "z": [12, 12] },
+            { "x": [8, 35], "z": [13, 13] },
+            { "x": [10, 34], "z": [14, 14] },
+            { "x": [11, 19], "z": [15, 15] },
+            { "x": [26, 33], "z": [15, 15] },
+            { "x": [13, 19], "z": [16, 16] },
+            { "x": [27, 29], "z": [16, 16] },
+            { "x": [17, 18], "z": [17, 17] }
+          ]
+        }
       }
     }
   ]

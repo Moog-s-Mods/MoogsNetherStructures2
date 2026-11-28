@@ -10,7 +10,24 @@
         },
         "processors": "minecraft:empty",
         "projection": "rigid",
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "adaptation_area": {
+          "columns": [
+            { "x": [9, 13], "z": [0, 0] },
+            { "x": [19, 33], "z": [0, 0] },
+            { "x": [35, 36], "z": [0, 0] },
+            { "x": [6, 35], "z": [1, 1] },
+            { "x": [3, 35], "z": [2, 2] },
+            { "x": [2, 35], "z": [3, 5] },
+            { "x": [1, 36], "z": [6, 9] },
+            { "x": [1, 35], "z": [10, 14] },
+            { "x": [6, 36], "z": [15, 15] },
+            { "x": [9, 36], "z": [16, 16] },
+            { "x": [0, 0], "z": [17, 17] },
+            { "x": [9, 25], "z": [17, 17] },
+            { "x": [33, 36], "z": [17, 17] }
+          ]
+        }
       }
     }
   ]

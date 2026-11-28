@@ -13,17 +13,32 @@
         "projection": "rigid",
         "enhanced_terrain_adaptation": {
           "kernel_size": 20,
-          "kernel_distance": 36,
+          "kernel_distance": 16,
           "top": "carve",
           "bottom": "none",
           "padding": {
-            "x": 2,
-            "z": 2,
+            "x": 0,
+            "z": 0,
             "top": 4,
             "bottom": 0
           }
         },
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "adaptation_area": {
+          "columns": [
+            { "x": [6, 8], "z": [0, 0] },
+            { "x": [4, 9], "z": [1, 1] },
+            { "x": [3, 10], "z": [2, 2] },
+            { "x": [2, 10], "z": [3, 3] },
+            { "x": [1, 10], "z": [4, 4] },
+            { "x": [1, 11], "z": [5, 5] },
+            { "x": [0, 11], "z": [6, 8] },
+            { "x": [0, 12], "z": [9, 10] },
+            { "x": [1, 12], "z": [11, 15] },
+            { "x": [3, 11], "z": [16, 16] },
+            { "x": [8, 10], "z": [17, 17] }
+          ]
+        }
       }
     }
   ]
