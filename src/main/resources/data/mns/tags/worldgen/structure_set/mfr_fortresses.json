@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "mfr:fortresses",
+      "required": false
+    },
+    {
       "id": "mfr:intact_fortress",
       "required": false
     },
