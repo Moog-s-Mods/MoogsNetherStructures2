@@ -10,6 +10,7 @@
   "land_search_direction": "LOWEST_LAND",
 
   "cannot_spawn_in_liquid": false,
+  "min_footprint_in_liquid": 0.75,
   "y_allowance": {
     "min_y_allowed": 30,
     "max_y_allowed": 32
