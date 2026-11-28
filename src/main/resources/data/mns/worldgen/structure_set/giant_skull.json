@@ -9,6 +9,10 @@
     "type": "moogs_structures:advanced_random_spread",
     "salt": 577483987,
     "spacing": 54,
-    "separation": 46
+    "separation": 46,
+    "super_exclusion_zone": {
+      "other_set": "#mns:fortresses",
+      "chunk_count": 10
+    }
   }
 }

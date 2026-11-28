@@ -15,6 +15,10 @@
       "vanilla_key": "fortress",
       "spacing": 30,
       "separation": 12
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mns:mfr_fortresses",
+      "chunk_count": 10
     }
   }
 }
