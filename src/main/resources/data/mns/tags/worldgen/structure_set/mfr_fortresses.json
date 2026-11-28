@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "mfr:intact_fortress",
+      "required": false
+    },
+    {
+      "id": "mfr:damaged_fortress",
+      "required": false
+    },
+    {
+      "id": "mfr:ruined_fortress",
+      "required": false
+    }
+  ]
+}
