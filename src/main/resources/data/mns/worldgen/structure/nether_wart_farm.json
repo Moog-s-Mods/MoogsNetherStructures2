@@ -9,12 +9,12 @@
   "terrain_adaptation": "none",
   "enhanced_terrain_adaptation": {
     "kernel_size": 20,
-    "kernel_distance": 36,
+    "kernel_distance": 16,
     "top": "carve",
     "bottom": "bury",
     "padding": {
-      "x": 2,
-      "z": 2,
+      "x": 0,
+      "z": 0,
       "top": 4,
       "bottom": -1
     }

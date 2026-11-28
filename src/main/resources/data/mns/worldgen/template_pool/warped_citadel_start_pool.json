@@ -13,7 +13,26 @@
         },
         "processors": "mns:warped_citadel",
         "projection": "rigid",
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "adaptation_area": {
+          "columns": [
+            { "x": [8, 18], "z": [0, 0] },
+            { "x": [6, 20], "z": [1, 1] },
+            { "x": [5, 21], "z": [2, 2] },
+            { "x": [4, 22], "z": [3, 3] },
+            { "x": [3, 23], "z": [4, 4] },
+            { "x": [2, 24], "z": [5, 5] },
+            { "x": [1, 25], "z": [6, 7] },
+            { "x": [0, 26], "z": [8, 18] },
+            { "x": [1, 25], "z": [19, 20] },
+            { "x": [2, 24], "z": [21, 21] },
+            { "x": [3, 23], "z": [22, 22] },
+            { "x": [4, 22], "z": [23, 23] },
+            { "x": [5, 21], "z": [24, 24] },
+            { "x": [6, 20], "z": [25, 25] },
+            { "x": [8, 18], "z": [26, 26] }
+          ]
+        }
       }
     }
   ]
