@@ -25,6 +25,7 @@
       "bottom": -1
     }
   },
+  "protect_from_carvers": 8,
   "start_height": {
     "absolute": 0
   },

@@ -14,6 +14,7 @@
 
   "step": "surface_structures",
   "terrain_adaptation": "beard_thin",
+  "protect_from_carvers": 11,
   "start_height": {
     "absolute": 0
   },
