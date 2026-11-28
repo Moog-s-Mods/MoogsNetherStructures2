@@ -6,6 +6,7 @@
 
 ### Added
 - Five new structures: the Crimson Manor, the Warped Citadel, the Warped Tower, the Crimson Library and the Giant Ribcage
+- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, often high above the lava sea, with blazes and wither skeletons guarding its forge, storerooms and treasure vault
 - Nether chests can hold maps that lead to the Giant Skull, the Train, the Copper Tower, the Nether Tower, the Small Arena, the Large Arena and the Dragon Arena
 - Structures now spawn in Better Nether and Incendium biomes, and in other mods' Nether biomes
 
@@ -13,13 +14,14 @@
 - Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
 - Skeletons and wither skeletons from the large arena's trial spawners now spawn with their iron armour and weapons on Minecraft 1.21.5 and newer
 - Two of the bridges no longer generate on top of each other
+- Bridges now only generate over lava lakes instead of inside netherrack walls
 - The small Nether brick ruin now looks like itself instead of the blackstone one
 - The armour stand in the mega fortress's open-air fork now wears its armour
 - Mega fortress guards in the large crossing, the small lower crossing and one staircase now have room to spawn
 - Chests that couldn't be opened because of a block above them now open
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 
 ---
 
