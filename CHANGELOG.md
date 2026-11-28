@@ -15,6 +15,7 @@
 - Skeletons and wither skeletons from the large arena's trial spawners now spawn with their iron armour and weapons on Minecraft 1.21.5 and newer
 - Two of the bridges no longer generate on top of each other
 - Bridges now only generate over lava lakes instead of inside netherrack walls
+- Bridges are now spread across the Nether instead of turning up in clusters
 - The small Nether brick ruin now looks like itself instead of the blackstone one
 - The armour stand in the mega fortress's open-air fork now wears its armour
 - Mega fortress guards in the large crossing, the small lower crossing and one staircase now have room to spawn
