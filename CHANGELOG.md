@@ -13,6 +13,7 @@
 ### Fixed
 - Fixed the mod not loading on NeoForge 1.20.5
 - Bridges now only generate down in lava lakes, instead of inside netherrack walls or on ledges above them
+- Bridges are now spread across the Nether instead of turning up in clusters
 - Nether Towers are now much rarer and Nether Wart Farms a little more common
 - The large arena's spawners now spawn wither skeletons and skeletons instead of zombified piglins and magma cubes
 - Armour stands in the mega fortress's roofed forks now wear their armour
