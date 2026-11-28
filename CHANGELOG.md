@@ -6,12 +6,13 @@
 
 ### Added
 - Five new structures: the Crimson Manor, the Warped Citadel, the Warped Tower, the Crimson Library and the Giant Ribcage
+- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, often high above the lava sea, with blazes and wither skeletons guarding its forge, storerooms and treasure vault
 - Nether chests can hold maps that lead to the Giant Skull, the Train, the Copper Tower, the Nether Tower, the Small Arena, the Large Arena and the Dragon Arena
 - The crimson forge, crimson lava well, large house and warped house now generate on 1.20
 
 ### Fixed
 - Fixed the mod not loading on NeoForge 1.20.5
-- Bridges now sit down in lava lakes instead of on ledges above them
+- Bridges now only generate down in lava lakes, instead of inside netherrack walls or on ledges above them
 - Nether Towers are now much rarer and Nether Wart Farms a little more common
 - The large arena's spawners now spawn wither skeletons and skeletons instead of zombified piglins and magma cubes
 - Armour stands in the mega fortress's roofed forks now wear their armour
@@ -23,7 +24,7 @@
 - Chests that couldn't be opened because of a block above them now open
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - The copper tower, both medium houses, the Nether Tower and the Nether Wart Farm blend into the ground more gently
 
 ---
