@@ -13,7 +13,25 @@
         },
         "processors": "mns:armored_stands",
         "projection": "rigid",
-        "element_type": "moogs_structures:versioned_single_pool_element"
+        "element_type": "moogs_structures:versioned_single_pool_element",
+        "adaptation_area": {
+          "columns": [
+            { "x": [0, 27], "z": [0, 0] },
+            { "x": [1, 26], "z": [1, 1] },
+            { "x": [2, 25], "z": [2, 3] },
+            { "x": [1, 26], "z": [4, 6] },
+            { "x": [2, 25], "z": [7, 9] },
+            { "x": [3, 24], "z": [10, 15] },
+            { "x": [4, 23], "z": [16, 18] },
+            { "x": [5, 22], "z": [19, 19] },
+            { "x": [6, 21], "z": [20, 20] },
+            { "x": [9, 18], "z": [21, 21] },
+            { "x": [10, 17], "z": [22, 22] },
+            { "x": [11, 16], "z": [23, 24] },
+            { "x": [12, 15], "z": [25, 27] },
+            { "x": [13, 14], "z": [28, 31] }
+          ]
+        }
       }
     }
   ]
