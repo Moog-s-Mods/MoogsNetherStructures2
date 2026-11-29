@@ -6,7 +6,18 @@
   "land_search_direction": "HIGHEST_LAND",
   "cannot_spawn_in_liquid": true,
   "step": "surface_structures",
-  "terrain_adaptation": "beard_thin",
+  "terrain_adaptation": "none",
+  "enhanced_terrain_adaptation": {
+    "kernel_size": 24,
+    "kernel_distance": 16,
+    "top": "carve",
+    "bottom": "bury",
+    "bottom_offset": 1,
+    "band": {
+      "bottom": 1,
+      "top": 1
+    }
+  },
   "protect_from_carvers": 11,
   "start_height": {
     "absolute": -2
