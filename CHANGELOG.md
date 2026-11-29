@@ -23,6 +23,9 @@
 
 ### Changed
 - Now requires Moog's Structure Lib 4.1.0 or newer
+- Greatly improved terrain adaptation around structures that previously looked unnatural
+  ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/272f913f8a9e4cd8a0f97aea191297ab.png)
+  ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/9b2a2e9dac2d4493bd64d276306e852f.png)
 
 ---
 
