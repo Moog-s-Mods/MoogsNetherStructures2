@@ -3,25 +3,26 @@
   "start_pool": "mns:nether_tower_start_pool",
   "size": 1,
   "biomes": "#mns:has_structure/nether_biomes",
-  "land_search_direction": "HIGHEST_LAND",
-  "cannot_spawn_in_liquid": true,
+  "land_search_direction": "FIXED_HEIGHT",
+  "cannot_spawn_in_liquid": false,
+  "min_footprint_in_liquid": 1.0,
   "step": "surface_structures",
   "terrain_adaptation": "none",
   "enhanced_terrain_adaptation": {
     "kernel_size": 20,
     "kernel_distance": 16,
     "top": "carve",
-    "bottom": "bury",
+    "bottom": "none",
     "padding": {
       "x": 0,
       "z": 0,
       "top": 4,
-      "bottom": -1
+      "bottom": 0
     }
   },
   "protect_from_carvers": 8,
   "start_height": {
-    "absolute": 2
+    "absolute": 32
   },
   "spawn_overrides": {}
 }
