@@ -11,16 +11,5 @@
   "start_height": {
     "absolute": 35
   },
-  "spawn_overrides": {},
-  "enhanced_terrain_adaptation": {
-    "kernel_size": 16,
-    "kernel_distance": 8,
-    "top": "carve",
-    "bottom": "carve",
-    "band": {
-      "bottom": 19,
-      "top": 47,
-      "piece_heights": [47]
-    }
-  }
+  "spawn_overrides": {}
 }
