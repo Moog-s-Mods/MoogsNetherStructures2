@@ -1,0 +1,83 @@
+{
+  "parent": "mns:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:warped_fungus",
+      "id": "minecraft:warped_fungus"
+    },
+    "title": {
+      "translate": "advancements.mns.fungus_landmarks.title",
+      "fallback": "Moldly interesting.. Fungi or a home?"
+    },
+    "description": {
+      "translate": "advancements.mns.fungus_landmarks.description",
+      "fallback": "Visit the Crimson Manor, Crimson Library, Warped Citadel or Warped Tower"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crimson_manor": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:crimson_manor",
+            "structures": [
+              "mns:crimson_manor"
+            ]
+          }
+        }
+      }
+    },
+    "crimson_library": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:crimson_library",
+            "structures": [
+              "mns:crimson_library"
+            ]
+          }
+        }
+      }
+    },
+    "warped_citadel": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:warped_citadel",
+            "structures": [
+              "mns:warped_citadel"
+            ]
+          }
+        }
+      }
+    },
+    "warped_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:warped_tower",
+            "structures": [
+              "mns:warped_tower"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "crimson_manor",
+      "crimson_library",
+      "warped_citadel",
+      "warped_tower"
+    ]
+  ]
+}

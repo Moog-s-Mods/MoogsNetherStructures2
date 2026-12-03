@@ -1,0 +1,69 @@
+{
+  "parent": "mns:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:skeleton_skull",
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "translate": "advancements.mns.giant_bones.title",
+      "fallback": "Bone to be wild"
+    },
+    "description": {
+      "translate": "advancements.mns.giant_bones.description",
+      "fallback": "Find a Giant Skull, a Giant Ribcage or a Sandy Skull"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "giant_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:giant_skull",
+            "structures": [
+              "mns:giant_skull"
+            ]
+          }
+        }
+      }
+    },
+    "giant_ribcage": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:giant_ribcage",
+            "structures": [
+              "mns:giant_ribcage"
+            ]
+          }
+        }
+      }
+    },
+    "sandy_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mns:sandy_skull",
+            "structures": [
+              "mns:sandy_skull"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "giant_skull",
+      "giant_ribcage",
+      "sandy_skull"
+    ]
+  ]
+}
