@@ -5,7 +5,7 @@
     },
     "title": {
       "translate": "advancements.mns.root.title",
-      "fallback": "Nether say never"
+      "fallback": "Moog's Nether Structures"
     },
     "description": {
       "translate": "advancements.mns.root.description",
