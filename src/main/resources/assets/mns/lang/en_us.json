@@ -12,5 +12,19 @@
   "filled_map.mns.small_arena_map": "Small Arena Map",
   "filled_map.mns.nether_tower_map": "Nether Tower Map",
   "filled_map.mns.large_arena_map": "Large Arena Map",
-  "filled_map.mns.dragon_arena_map": "Dragon Arena Map"
+  "filled_map.mns.dragon_arena_map": "Dragon Arena Map",
+  "advancements.mns.root.title": "Nether say never",
+  "advancements.mns.root.description": "Discover one of Moog's Nether Structures",
+  "advancements.mns.arena.title": "Arena-thing could happen",
+  "advancements.mns.arena.description": "Step into a Small, Large or Dragon Arena",
+  "advancements.mns.dragon_hoard.title": "Hoard to please",
+  "advancements.mns.dragon_hoard.description": "Loot the epic chest in the Dragon Arena",
+  "advancements.mns.hanging_spire.title": "Hang in there",
+  "advancements.mns.hanging_spire.description": "Find a Hanging Spire dangling from a cavern ceiling",
+  "advancements.mns.giant_bones.title": "Bone to be wild",
+  "advancements.mns.giant_bones.description": "Find a Giant Skull, a Giant Ribcage or a Sandy Skull",
+  "advancements.mns.fungus_landmarks.title": "Moldly interesting.. Fungi or a home?",
+  "advancements.mns.fungus_landmarks.description": "Visit the Crimson Manor, Crimson Library, Warped Citadel or Warped Tower",
+  "advancements.mns.nether_tour.title": "Hell of a tour",
+  "advancements.mns.nether_tour.description": "Find an arena, a Hanging Spire, a giant skeleton, a fungus landmark, the Nether Tower, the Copper Tower and the Train"
 }

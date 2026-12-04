@@ -1,0 +1,307 @@
+{
+  "parent": "mns:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancements.mns.nether_tour.title",
+      "fallback": "Hell of a tour"
+    },
+    "description": {
+      "translate": "advancements.mns.nether_tour.description",
+      "fallback": "Find an arena, a Hanging Spire, a giant skeleton, a fungus landmark, the Nether Tower, the Copper Tower and the Train"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "small_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:small_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:large_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dragon_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:dragon_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "hanging_spire": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:hanging_spire"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "giant_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:giant_skull"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "giant_ribcage": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:giant_ribcage"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sandy_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:sandy_skull"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "crimson_manor": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:crimson_manor"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "crimson_library": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:crimson_library"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "warped_citadel": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:warped_citadel"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "warped_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:warped_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "nether_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:nether_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "copper_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:copper_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "train": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mns:train"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "small_arena",
+      "large_arena",
+      "dragon_arena"
+    ],
+    [
+      "hanging_spire"
+    ],
+    [
+      "giant_skull",
+      "giant_ribcage",
+      "sandy_skull"
+    ],
+    [
+      "crimson_manor",
+      "crimson_library",
+      "warped_citadel",
+      "warped_tower"
+    ],
+    [
+      "nether_tower"
+    ],
+    [
+      "copper_tower"
+    ],
+    [
+      "train"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

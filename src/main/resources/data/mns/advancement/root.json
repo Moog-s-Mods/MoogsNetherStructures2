@@ -1,0 +1,995 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": {
+      "translate": "advancements.mns.root.title",
+      "fallback": "Nether say never"
+    },
+    "description": {
+      "translate": "advancements.mns.root.description",
+      "fallback": "Discover one of Moog's Nether Structures"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/nether",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bridge_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bridge_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bridge_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_3"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bridge_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_4"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bridge_5": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_5"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bridge_6": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:bridge_6"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "circle_blackstone": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:circle_blackstone"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "circle_nether_brick": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:circle_nether_brick"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "copper_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:copper_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crimson_forge": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:crimson_forge"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crimson_lava_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:crimson_lava_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crimson_library": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:crimson_library"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "crimson_manor": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:crimson_manor"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dragon_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:dragon_arena"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "giant_ribcage": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:giant_ribcage"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "giant_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:giant_skull"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "grave_yard": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:grave_yard"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "hanging_spire": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:hanging_spire"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:large_arena"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_blackstone_pillars": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:large_blackstone_pillars"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_blackstone_walls": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:large_blackstone_walls"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_house_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:large_house_1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "large_nether_brick": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:large_nether_brick"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lava_pool": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:lava_pool"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "leafy_rubble": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:leafy_rubble"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_blackstone": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_blackstone"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_crimson_fungus": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_crimson_fungus"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_crimson_fungus_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_crimson_fungus_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_crimson_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_crimson_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_house_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_house_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_warped_fungus": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_warped_fungus"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_warped_fungus_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_warped_fungus_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "medium_warped_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:medium_warped_well"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nether_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:nether_tower"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "nether_wart_farm": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:nether_wart_farm"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ruined_portal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:ruined_portal"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sandy_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:sandy_skull"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "shrine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:shrine"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:small_arena"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_nether_brick": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:small_nether_brick"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "smoking_shrine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:smoking_shrine"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "soul_fire": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:soul_fire"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "sword": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:sword"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "train": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:train"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_blackstone": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_blackstone"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_blackstone_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_blackstone_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_blackstone_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_blackstone_3"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_blackstone_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_blackstone_4"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_nether_brick": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_nether_brick"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_nether_brick_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_nether_brick_2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "very_small_nether_brick_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:very_small_nether_brick_3"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_citadel": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:warped_citadel"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_dome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:warped_dome"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:warped_house"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_pool": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:warped_pool"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "warped_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mns:warped_tower"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bridge_1",
+      "bridge_2",
+      "bridge_3",
+      "bridge_4",
+      "bridge_5",
+      "bridge_6",
+      "circle_blackstone",
+      "circle_nether_brick",
+      "copper_tower",
+      "crimson_forge",
+      "crimson_lava_well",
+      "crimson_library",
+      "crimson_manor",
+      "dragon_arena",
+      "giant_ribcage",
+      "giant_skull",
+      "grave_yard",
+      "hanging_spire",
+      "large_arena",
+      "large_blackstone_pillars",
+      "large_blackstone_walls",
+      "large_house_1",
+      "large_nether_brick",
+      "lava_pool",
+      "leafy_rubble",
+      "medium_blackstone",
+      "medium_crimson_fungus",
+      "medium_crimson_fungus_2",
+      "medium_crimson_well",
+      "medium_house",
+      "medium_house_2",
+      "medium_warped_fungus",
+      "medium_warped_fungus_2",
+      "medium_warped_well",
+      "nether_tower",
+      "nether_wart_farm",
+      "ruined_portal",
+      "sandy_skull",
+      "shrine",
+      "small_arena",
+      "small_nether_brick",
+      "smoking_shrine",
+      "soul_fire",
+      "sword",
+      "train",
+      "very_small_blackstone",
+      "very_small_blackstone_2",
+      "very_small_blackstone_3",
+      "very_small_blackstone_4",
+      "very_small_nether_brick",
+      "very_small_nether_brick_2",
+      "very_small_nether_brick_3",
+      "warped_citadel",
+      "warped_dome",
+      "warped_house",
+      "warped_pool",
+      "warped_tower"
+    ]
+  ]
+}

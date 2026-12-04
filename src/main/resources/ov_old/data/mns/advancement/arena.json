@@ -1,0 +1,83 @@
+{
+  "parent": "mns:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancements.mns.arena.title",
+      "fallback": "Arena-thing could happen"
+    },
+    "description": {
+      "translate": "advancements.mns.arena.description",
+      "fallback": "Step into a Small, Large or Dragon Arena"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "small_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mns:small_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mns:large_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dragon_arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mns:dragon_arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "small_arena",
+      "large_arena",
+      "dragon_arena"
+    ]
+  ]
+}

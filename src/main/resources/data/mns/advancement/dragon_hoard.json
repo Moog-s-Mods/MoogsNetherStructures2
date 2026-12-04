@@ -1,0 +1,35 @@
+{
+  "parent": "mns:arena",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.mns.dragon_hoard.title",
+      "fallback": "Hoard to please"
+    },
+    "description": {
+      "translate": "advancements.mns.dragon_hoard.description",
+      "fallback": "Loot the epic chest in the Dragon Arena"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": [
+          "mns:chests/dragon_arena/epic"
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot"
+    ]
+  ]
+}

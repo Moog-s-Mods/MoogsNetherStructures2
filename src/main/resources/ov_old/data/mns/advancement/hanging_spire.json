@@ -1,0 +1,45 @@
+{
+  "parent": "mns:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:chain"
+    },
+    "title": {
+      "translate": "advancements.mns.hanging_spire.title",
+      "fallback": "Hang in there"
+    },
+    "description": {
+      "translate": "advancements.mns.hanging_spire.description",
+      "fallback": "Find a Hanging Spire dangling from a cavern ceiling"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "hanging_spire": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mns:hanging_spire"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "hanging_spire"
+    ]
+  ]
+}
