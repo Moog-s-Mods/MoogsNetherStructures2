@@ -2,30 +2,28 @@
 
 ---
 
-## [3.1.2]
+## [3.2.0]
 
 ### Added
 - Five new structures: the Crimson Manor, the Warped Citadel, the Warped Tower, the Crimson Library and the Giant Ribcage
-- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, often high above the lava sea, with blazes and wither skeletons guarding its forge, storerooms and treasure vault
-- Nether chests can hold maps that lead to the Giant Skull, the Train, the Copper Tower, the Nether Tower, the Small Arena, the Large Arena and the Dragon Arena
-- Structures now spawn in Better Nether and Incendium biomes, and in other mods' Nether biomes
-
-### Fixed
-- Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
-- Skeletons and wither skeletons from the large arena's trial spawners now spawn with their iron armour and weapons on Minecraft 1.21.5 and newer
-- Two of the bridges no longer generate on top of each other
-- Bridges now only generate over lava lakes instead of inside netherrack walls
-- Bridges are now spread across the Nether instead of turning up in clusters
-- The small Nether brick ruin now looks like itself instead of the blackstone one
-- The armour stand in the mega fortress's open-air fork now wears its armour
-- Mega fortress guards in the large crossing, the small lower crossing and one staircase now have room to spawn
-- Chests that couldn't be opened because of a block above them now open
+- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, guarded by blazes and wither skeletons
+- Nether chests can hold maps to the Giant Skull, the Train, the Copper Tower, the Nether Tower and the arenas
+- Advancements for finding the Arena, dragon hoards, Hanging Spires, giant bones and fungus landmarks, with a challenge for touring them all
+- Structures now spawn in Better Nether, Incendium and other mods' Nether biomes
 
 ### Changed
-- Now requires Moog's Structure Lib 4.1.0 or newer
-- Greatly improved terrain adaptation around structures that previously looked unnatural
+- On new installs the mega fortress now replaces the vanilla nether fortress. You can turn this off in Moog's Structure Lib's config
+- The mega fortress is moving to its own mod, Moog's Fortress Reimagined. Once you install it, this mod's mega fortress turns off by itself, and a later update will remove it from here
+- Structures sit in the ground much more naturally instead of cutting square holes
   ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/272f913f8a9e4cd8a0f97aea191297ab.png)
   ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/9b2a2e9dac2d4493bd64d276306e852f.png)
+- The Nether Tower now only stands in lava lakes, raised on pillars to the lake floor
+- Now requires Moog's Structure Lib 4.1.0 or newer
+
+### Fixed
+- Chests on Minecraft 26.3 now give full stacks and enchanted items
+- Bridges now only generate over lava lakes, spread across the Nether instead of in clusters
+- Lots of small fixes to mobs, armour stands, chests and how structures look
 
 ---
 
