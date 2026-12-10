@@ -2,34 +2,28 @@
 
 ---
 
-## [3.1.2]
+## [3.2.0]
 
 ### Added
 - Five new structures: the Crimson Manor, the Warped Citadel, the Warped Tower, the Crimson Library and the Giant Ribcage
-- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, often high above the lava sea, with blazes and wither skeletons guarding its forge, storerooms and treasure vault
-- Nether chests can hold maps that lead to the Giant Skull, the Train, the Copper Tower, the Nether Tower, the Small Arena, the Large Arena and the Dragon Arena
+- The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, guarded by blazes and wither skeletons
+- Nether chests can hold maps to the Giant Skull, the Train, the Copper Tower, the Nether Tower and the arenas
+- Advancements for finding the Arena, dragon hoards, Hanging Spires, giant bones and fungus landmarks, with a challenge for touring them all
 - The crimson forge, crimson lava well, large house and warped house now generate on 1.20
 
-### Fixed
-- Fixed the mod not loading on NeoForge 1.20.5
-- Bridges now only generate down in lava lakes, instead of inside netherrack walls or on ledges above them
-- Bridges are now spread across the Nether instead of turning up in clusters
-- Nether Towers are now much rarer and Nether Wart Farms a little more common
-- The large arena's spawners now spawn wither skeletons and skeletons instead of zombified piglins and magma cubes
-- Armour stands in the mega fortress's roofed forks now wear their armour
-- Crimson structures no longer spawn in warped forests, nor warped structures in crimson forests
-- The small Nether brick ruin now looks like itself instead of the blackstone one
-- The dragon arena's spawners no longer spawn zombified piglins
-- The armour stand in the mega fortress's open-air fork now wears its armour
-- Mega fortress guards in the large crossing and the small lower crossing now have room to spawn
-- Chests that couldn't be opened because of a block above them now open
-
 ### Changed
-- Now requires Moog's Structure Lib 4.1.0 or newer
-- Greatly improved terrain adaptation around structures that previously looked unnatural
+- On new installs the mega fortress now replaces the vanilla nether fortress. You can turn this off in Moog's Structure Lib's config
+- The mega fortress is moving to its own mod, Moog's Fortress Reimagined. Once you install it, this mod's mega fortress turns off by itself, and a later update will remove it from here
+- Structures sit in the ground much more naturally instead of cutting square holes
   ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/272f913f8a9e4cd8a0f97aea191297ab.png)
   ![Terrain adaptation around a Nether structure](https://i.moogsmods.com/images/9b2a2e9dac2d4493bd64d276306e852f.png)
-- The copper tower, both medium houses, the Nether Tower and the Nether Wart Farm blend into the ground more gently
+- The Nether Tower now only stands in lava lakes, raised on pillars to the lake floor
+- Now requires Moog's Structure Lib 4.1.0 or newer
+
+### Fixed
+- The mod loads on NeoForge 1.20.5 again
+- Bridges now only generate over lava lakes, spread across the Nether instead of in clusters
+- Lots of small fixes to mobs, armour stands, chests and how structures look
 
 ---
 
