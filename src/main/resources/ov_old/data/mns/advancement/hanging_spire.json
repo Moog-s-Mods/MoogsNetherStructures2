@@ -2,7 +2,7 @@
   "parent": "mns:root",
   "display": {
     "icon": {
-      "id": "minecraft:chain"
+      "id": "minecraft:soul_lantern"
     },
     "title": {
       "translate": "advancements.mns.hanging_spire.title",
