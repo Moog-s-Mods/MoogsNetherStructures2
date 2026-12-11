@@ -6,7 +6,11 @@
 
 ### Added
 - Five new structures: the Crimson Manor, the Warped Citadel, the Warped Tower, the Crimson Library and the Giant Ribcage
+  ![Crimson Manor](https://i.moogsmods.com/images/52d04387ac1d4530ae00ae12a943c748.png)
+  ![Warped Citadel](https://i.moogsmods.com/images/121b7b7f9e0342f79caa9ae23b2db755.png)
+  ![Warped Tower](https://i.moogsmods.com/images/9c536313f20f4c868b799dbb877942b2.png)
 - The Hanging Spire, an upside-down deepslate tower that hangs from the ceilings of the Nether's tallest caverns, guarded by blazes and wither skeletons
+  ![Hanging Spire](https://i.moogsmods.com/images/e58ce26355ac48d2875d22846c4dc41f.png)
 - Nether chests can hold maps to the Giant Skull, the Train, the Copper Tower, the Nether Tower and the arenas
 - Advancements for finding the Arena, dragon hoards, Hanging Spires, giant bones and fungus landmarks, with a challenge for touring them all
 - The crimson forge, crimson lava well, large house and warped house now generate on 1.20
