@@ -2,6 +2,13 @@
 
 ---
 
+## [3.2.1]
+
+### Fixed
+- The Hanging Spire advancement works again on Forge 1.21.9 and 1.21.10
+
+---
+
 ## [3.2.0]
 
 ### Added
