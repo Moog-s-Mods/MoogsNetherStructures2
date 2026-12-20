@@ -2,6 +2,13 @@
 
 ---
 
+## [3.2.2]
+
+### Added
+- Now works on Minecraft 26.4 and 26.4.1
+
+---
+
 ## [3.2.1]
 
 ### Fixed
